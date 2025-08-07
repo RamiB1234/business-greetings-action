@@ -1,0 +1,15 @@
+{
+  "name": "github-action-greeting",
+  "version": "1.0.0",
+  "description": "A simple GitHub Action that greets a user and outputs a timestamp.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@actions/core": "^1.10.0",
+    "moment": "^2.29.4"
+  }
+}
